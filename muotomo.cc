@@ -1,9 +1,3 @@
-// =============================================================================
-// muotomo.cc  -  Part 1: muon scattering tomography with a rectangular-bar
-// tracker, EcoMug cosmic muons, no momentum information.
-//   ./muotomo macro.mac        (batch)        ./muotomo   (interactive, vis.mac)
-// Physics as validated in Week 1: FTFP_BERT + EM option 4.
-// =============================================================================
 #include "ActionInitialization.hh"
 #include "Config.hh"
 #include "DetectorConstruction.hh"
