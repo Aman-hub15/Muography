@@ -1,0 +1,6 @@
+/run/verbose 0
+/muo/det/target 1
+/muo/source/type ecomug
+/muo/output/file quick_test
+/run/initialize
+/run/beamOn 2000

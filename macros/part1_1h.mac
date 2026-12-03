@@ -1,0 +1,9 @@
+/run/verbose 0
+/muo/det/barShape rect
+/muo/det/target 1
+/muo/source/type ecomug
+/muo/ecomug/seed 2026
+/muo/output/file part1_1h
+/run/initialize
+/run/printProgress 20000
+/run/beamOn 167000

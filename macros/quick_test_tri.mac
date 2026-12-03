@@ -1,0 +1,7 @@
+/run/verbose 0
+/muo/det/barShape tri
+/muo/det/target 1
+/muo/source/type ecomug
+/muo/output/file quick_test_tri
+/run/initialize
+/run/beamOn 2000

@@ -1,0 +1,11 @@
+/run/verbose 0
+/muo/det/scene cask
+/muo/det/barShape tri
+/muo/det/target 0
+/muo/source/type ecomug
+/muo/ecomug/skySize 4 m
+/muo/ecomug/height 3.06 m
+/muo/ecomug/seed 1001
+/muo/output/file calib_cask_tri
+/run/initialize
+/run/beamOn 50000
